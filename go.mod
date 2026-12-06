@@ -3,7 +3,7 @@ module github.com/zoster81/scripthold
 go 1.27.4
 
 require (
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	github.com/pmezard/go-difflib v1.0.0
 	github.com/wlynxg/chardet v1.0.5
 	github.com/zoster81/marksplice v1.2.0
